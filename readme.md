@@ -46,7 +46,7 @@ Copyright © 2026 Your Name. All rights reserved.
 ## 💡 About
 
 > [!NOTE]
-> **Project Name** is a demonstration project showing how a colorful, well-structured GitHub README can look. Replace this section with your own description.
+> **Demonstartion** is a demonstration project showing how a colorful, well-structured GitHub README can look. Replace this section with your own description.
 
 - 🎯 What problem the project solves
 - 👥 Who it is for
